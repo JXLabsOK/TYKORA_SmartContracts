@@ -32,6 +32,6 @@ jobs:
         fail-on: none
 
     - name: Upload SARIF file
-      uses: github/codeql-action/upload-sarif@181d5eefc20863364f96762470ba6f862bdef56b #v3.29.2
+      uses: github/codeql-action/upload-sarif@87557b9c84dde89fdd9b10e88954ac2f4248e463 #v4.36.1
       with:
         sarif_file: ${{ steps.slither.outputs.sarif }}
